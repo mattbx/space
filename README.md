@@ -75,7 +75,7 @@ Plain Lua 5.3 or later, no norns needed. Each check compares the result with a n
 
 ## how it was made
 
-I made space with Claude, Anthropic's AI. I asked for a one-knob reverb for a norns script I was playing with. Claude wrote the library and the tests, and I'm tuning the curves by ear. The checks above run before every change.
+Claude (Anthropic's AI) and I made this together. I'd love to say I wrote every line myself, but that would be a bit of a fib: Claude did the heavy lifting, and I planned, steered and listened with real ears. The checks above run before every change.
 
 ## licence
 
